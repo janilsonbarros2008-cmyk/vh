@@ -1,4 +1,7 @@
-# vhmkdir -p nutrie && cd nutrie
+[build]
+  # base = "some-directory"  # Remove or correct this line
+  publish = "dist"
+  command = "npm run build"[build]
 mkdir -p public src/components src/lib src/pages/aluno src/pages/admin supabase/migrations supabase/functions/nutri-ia supabase/seed
 
 cat > package.json <<'NUTRIE_EOF'

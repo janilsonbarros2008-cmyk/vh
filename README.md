@@ -1,4 +1,4 @@
-[build]
+?[build]
   # base = "some-directory"  # Remove or correct this line
   publish = "dist"
   command = "npm run build"[build]
